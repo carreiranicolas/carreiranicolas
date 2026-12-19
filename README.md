@@ -2,8 +2,6 @@
 
 Let's talk about Software Development, AI Engineering, automations and problem solving? 💭
 
----
-
 ## Stack
 
 **Backend**  
